@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "zyruel",
+  "description": "Claude Code plugins by Zyruel.",
+  "owner": { "name": "Zyruel", "url": "https://github.com/Zyruel" },
+  "plugins": [
+    {
+      "name": "zw",
+      "description": "A personal way of working with Claude Code: a session-start summary and a base guard against irreversible git and shell commands.",
+      "source": { "source": "github", "repo": "Zyruel/zw" },
+      "homepage": "https://github.com/Zyruel/zw",
+      "license": "MIT"
+    }
+  ]
+}
